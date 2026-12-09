@@ -5,9 +5,9 @@
   "last_changed": "2026-11-07"
  },
  "2357": {
-  "sha256": "8ec6bde308c345e33248ce77f829b190f908524fb6181289aff29792e215de6c",
+  "sha256": "8e106a2c3101cce75538eec898fec8e009182b74cebc2cc1b422358f41ac2a8a",
   "pdf_url": "https://www.saitama-u12.com/files/topics/2357_ext_16_0.pdf",
-  "last_changed": "2026-11-06"
+  "last_changed": "2026-12-09"
  },
  "1228": {
   "sha256": "9efedb4c327065e1ac3a6153ca4cdaec30e83f14101113050e284942b263e9cc",
@@ -65,9 +65,9 @@
   "last_changed": "2026-11-21"
  },
  "2432": {
-  "sha256": "a9e86d92da85628c7266018a2e6429e42856ff70a892c76de201847f3375713e",
+  "sha256": "87b6ef80ff20ca053e789cd79f1066b227311ffb8e278f6705fdeecff0525911",
   "pdf_url": "https://www.saitama-u12.com/files/topics/2432_ext_16_0.pdf",
-  "last_changed": "2026-11-10"
+  "last_changed": "2026-12-09"
  },
  "1246": {
   "sha256": "d41c25ef0b07ddf6bc56bb9c307d2433b8344ec6f5de54c790e26a0f014dae2d",
@@ -120,9 +120,9 @@
   "last_changed": "2026-11-21"
  },
  "1244": {
-  "sha256": "196188ae1c9878cddb361e01b597981ffb3069f7fd63642718b92b877008aef1",
+  "sha256": "65d618c0c4d78011a382d712cb0e38a6208e6536942ed47bd01c953a8504b2e2",
   "pdf_url": "https://www.saitama-u12.com/files/topics/1244_ext_16_0.pdf",
-  "last_changed": "2026-11-21"
+  "last_changed": "2026-12-09"
  },
  "1245": {
   "sha256": "383d7c97b29ca0acb522cd8b8f404e0b000ca1ea11303854fe12ab5ab3552c64",
@@ -160,14 +160,14 @@
   "last_changed": "2026-12-04"
  },
  "1257": {
-  "sha256": "7ba0be55a46cab8aebe646eb48cb1274515b9d7a4ad08000a4e244c5dd88ab8c",
+  "sha256": "335a6167418849769e46d5986ff995120a10c82b36e60e3fee5cf5fef5f6502f",
   "pdf_url": "https://www.saitama-u12.com/files/topics/1257_ext_16_0.pdf",
-  "last_changed": "2026-12-04"
+  "last_changed": "2026-12-09"
  },
  "1258": {
-  "sha256": "65ecd345f16a33c501e6f5c4765a2118072e5e6a1dc1df0c299cbd7818042056",
+  "sha256": "c136dfa967e97f78424b73064f4c703896d9ead6ad9c57016ae65060d2b76959",
   "pdf_url": "https://www.saitama-u12.com/files/topics/1258_ext_16_0.pdf",
-  "last_changed": "2026-11-21"
+  "last_changed": "2026-12-09"
  },
  "1259": {
   "sha256": "08ac7480119a5ce48097b414e46c9ef3a04534ebe609728bc953393d8c22d2e2",
@@ -195,9 +195,9 @@
   "last_changed": "2026-12-07"
  },
  "2433": {
-  "sha256": "db47c0bf8add6f32c6ce56e054c74df56e0e805905de0af3d95f7bad972cec2c",
+  "sha256": "b5ae10f9b83921307306f7a6fa099e26122ffe8d52074347f6ae59885737bb46",
   "pdf_url": "https://www.saitama-u12.com/files/topics/2433_ext_16_0.pdf",
-  "last_changed": "2026-12-04"
+  "last_changed": "2026-12-09"
  },
  "1265": {
   "sha256": "b2bb1f0033ec716124d2aa45738436a29be34d9f008e4d5dd09ce0b86872cadb",
@@ -265,8 +265,8 @@
   "last_changed": "2026-11-21"
  },
  "2189": {
-  "sha256": "b6db4f69ebdb05d2abca6448dc7a8edb726897031d73fc7871df2188c897dd4a",
+  "sha256": "cd41eb39c3702727fa383ee00f24c7e64391a7a89ef6b8921a70138ce196917d",
   "pdf_url": "https://www.saitama-u12.com/files/topics/2189_ext_16_0.pdf",
-  "last_changed": "2026-12-04"
+  "last_changed": "2026-12-09"
  }
 }

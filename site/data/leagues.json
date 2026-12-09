@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:57:35.991801+09:00",
+ "generated_at": "2026-12-09T14:16:19.921387+09:00",
  "source": "https://www.saitama-u12.com/league/",
  "leagues": [
   {
@@ -668,22 +668,24 @@
    "standings": [
     {
      "team": "Ｆ．Ｃ．ＶＥＬＳＡ",
-     "win": 11,
+     "win": 12,
      "draw": 2,
-     "loss": 2,
-     "played": 15,
-     "points": 35,
-     "pdf_points": 35,
+     "loss": 3,
+     "played": 17,
+     "points": 38,
+     "pdf_points": 38,
      "rank": 1,
      "h2h": [
       [
-       "draw"
+       "draw",
+       "loss"
       ],
       [
        "win",
        "win"
       ],
       [
+       "win",
        "win"
       ],
       null,
@@ -712,72 +714,6 @@
       ],
       [
        "loss",
-       "win"
-      ]
-     ],
-     "opp_labels": [
-      "さいたまシティーノースフットボールクラブ",
-      "東松山ぺレーニアフットボールクラブジュニア",
-      "ペラーダジュニアーズ",
-      "Ｆ．Ｃ．ＶＥＬＳＡ",
-      "レアル狭山ＦＣ",
-      "レジスタFC八潮",
-      "ＫＩＤＳＰＯＷＥＲ．ＳＣ",
-      "カムイジュニア千代田",
-      "ＦＣ ａｒｃｏ iris m",
-      "ＪＳＣ ＧＲＡＮＴ",
-      "ＧＲＡＮＴ"
-     ],
-     "pdf_rank": null,
-     "notes": [],
-     "note": null
-    },
-    {
-     "team": "レアル狭山ＦＣ",
-     "win": 9,
-     "draw": 4,
-     "loss": 2,
-     "played": 15,
-     "points": 31,
-     "pdf_points": 31,
-     "rank": 2,
-     "h2h": [
-      [
-       "win",
-       "draw"
-      ],
-      [
-       "win",
-       "win"
-      ],
-      [
-       "win",
-       "win"
-      ],
-      [
-       "win"
-      ],
-      null,
-      [
-       "draw"
-      ],
-      [
-       "draw",
-       "draw"
-      ],
-      [
-       "win",
-       "win"
-      ],
-      [
-       "loss",
-       "loss"
-      ],
-      [
-       "loss",
-       "loss"
-      ],
-      [
        "win"
       ]
      ],
@@ -800,13 +736,13 @@
     },
     {
      "team": "ＪＳＣ ＧＲＡＮＴ",
-     "win": 9,
+     "win": 11,
      "draw": 3,
      "loss": 3,
-     "played": 15,
-     "points": 30,
-     "pdf_points": 30,
-     "rank": 3,
+     "played": 17,
+     "points": 36,
+     "pdf_points": 36,
+     "rank": 2,
      "h2h": [
       [
        "draw"
@@ -816,6 +752,7 @@
        "win"
       ],
       [
+       "win",
        "win"
       ],
       [
@@ -823,7 +760,8 @@
        "loss"
       ],
       [
-       "loss"
+       "loss",
+       "win"
       ],
       [
        "win",
@@ -862,13 +800,81 @@
      "note": null
     },
     {
-     "team": "ＦＣ ａｒｃｏ iris m",
+     "team": "レアル狭山ＦＣ",
      "win": 9,
+     "draw": 5,
+     "loss": 3,
+     "played": 17,
+     "points": 32,
+     "pdf_points": 32,
+     "rank": 3,
+     "h2h": [
+      [
+       "win",
+       "draw"
+      ],
+      [
+       "win",
+       "win"
+      ],
+      [
+       "win",
+       "win"
+      ],
+      [
+       "win"
+      ],
+      null,
+      [
+       "draw",
+       "draw"
+      ],
+      [
+       "draw",
+       "draw"
+      ],
+      [
+       "win",
+       "win"
+      ],
+      [
+       "loss",
+       "loss"
+      ],
+      [
+       "loss",
+       "loss"
+      ],
+      [
+       "win",
+       "loss"
+      ]
+     ],
+     "opp_labels": [
+      "さいたまシティーノースフットボールクラブ",
+      "東松山ぺレーニアフットボールクラブジュニア",
+      "ペラーダジュニアーズ",
+      "Ｆ．Ｃ．ＶＥＬＳＡ",
+      "レアル狭山ＦＣ",
+      "レジスタFC八潮",
+      "ＫＩＤＳＰＯＷＥＲ．ＳＣ",
+      "カムイジュニア千代田",
+      "ＦＣ ａｒｃｏ iris m",
+      "ＪＳＣ ＧＲＡＮＴ",
+      "ＧＲＡＮＴ"
+     ],
+     "pdf_rank": null,
+     "notes": [],
+     "note": null
+    },
+    {
+     "team": "ＦＣ ａｒｃｏ iris m",
+     "win": 10,
      "draw": 1,
-     "loss": 5,
-     "played": 15,
-     "points": 28,
-     "pdf_points": 28,
+     "loss": 6,
+     "played": 17,
+     "points": 31,
+     "pdf_points": 31,
      "rank": 4,
      "h2h": [
       [
@@ -876,6 +882,7 @@
        "loss"
       ],
       [
+       "win",
        "win"
       ],
       [
@@ -894,6 +901,7 @@
        "loss"
       ],
       [
+       "loss",
        "loss"
       ],
       [
@@ -926,12 +934,12 @@
     },
     {
      "team": "さいたまシティーノースフットボールクラブ",
-     "win": 7,
+     "win": 8,
      "draw": 3,
-     "loss": 5,
-     "played": 15,
-     "points": 24,
-     "pdf_points": 24,
+     "loss": 6,
+     "played": 17,
+     "points": 27,
+     "pdf_points": 27,
      "rank": 5,
      "h2h": [
       null,
@@ -944,7 +952,8 @@
        "win"
       ],
       [
-       "draw"
+       "draw",
+       "win"
       ],
       [
        "loss",
@@ -959,7 +968,8 @@
        "loss"
       ],
       [
-       "win"
+       "win",
+       "loss"
       ],
       [
        "loss",
@@ -992,12 +1002,12 @@
     },
     {
      "team": "ＫＩＤＳＰＯＷＥＲ．ＳＣ",
-     "win": 6,
+     "win": 7,
      "draw": 3,
-     "loss": 6,
-     "played": 15,
-     "points": 21,
-     "pdf_points": 21,
+     "loss": 7,
+     "played": 17,
+     "points": 24,
+     "pdf_points": 24,
      "rank": 6,
      "h2h": [
       [
@@ -1020,7 +1030,8 @@
        "draw"
       ],
       [
-       "win"
+       "win",
+       "loss"
       ],
       null,
       [
@@ -1028,9 +1039,11 @@
        "loss"
       ],
       [
+       "win",
        "win"
       ],
       [
+       "win",
        "win"
       ],
       [
@@ -1057,12 +1070,12 @@
     },
     {
      "team": "レジスタFC八潮",
-     "win": 4,
-     "draw": 4,
+     "win": 5,
+     "draw": 5,
      "loss": 7,
-     "played": 15,
-     "points": 16,
-     "pdf_points": 16,
+     "played": 17,
+     "points": 20,
+     "pdf_points": 20,
      "rank": 7,
      "h2h": [
       [
@@ -1082,11 +1095,13 @@
        "loss"
       ],
       [
+       "draw",
        "draw"
       ],
       null,
       [
-       "loss"
+       "loss",
+       "win"
       ],
       [
        "draw"
@@ -1125,8 +1140,8 @@
      "team": "ペラーダジュニアーズ",
      "win": 3,
      "draw": 3,
-     "loss": 9,
-     "played": 15,
+     "loss": 11,
+     "played": 17,
      "points": 12,
      "pdf_points": 12,
      "rank": 8,
@@ -1141,6 +1156,7 @@
       ],
       null,
       [
+       "loss",
        "loss"
       ],
       [
@@ -1166,6 +1182,7 @@
        "loss"
       ],
       [
+       "loss",
        "loss"
       ]
      ],
@@ -1188,19 +1205,21 @@
     },
     {
      "team": "カムイジュニア千代田",
-     "win": 2,
+     "win": 3,
      "draw": 2,
-     "loss": 11,
-     "played": 15,
-     "points": 8,
-     "pdf_points": 8,
+     "loss": 12,
+     "played": 17,
+     "points": 11,
+     "pdf_points": 11,
      "rank": 9,
      "h2h": [
       [
-       "loss"
+       "loss",
+       "win"
       ],
       [
-       "win"
+       "win",
+       "loss"
       ],
       [
        "draw",
@@ -1254,12 +1273,12 @@
     },
     {
      "team": "東松山ぺレーニアフットボールクラブジュニア",
-     "win": 2,
+     "win": 3,
      "draw": 1,
-     "loss": 12,
-     "played": 15,
-     "points": 7,
-     "pdf_points": 7,
+     "loss": 13,
+     "played": 17,
+     "points": 10,
+     "pdf_points": 10,
      "rank": 10,
      "h2h": [
       [
@@ -1287,12 +1306,15 @@
        "loss"
       ],
       [
+       "loss",
+       "win"
+      ],
+      [
+       "loss",
        "loss"
       ],
       [
-       "loss"
-      ],
-      [
+       "loss",
        "loss"
       ],
       [
@@ -1318,8 +1340,8 @@
      "note": null
     }
    ],
-   "pdf_date": "2026-11-03",
-   "last_changed": "2026-11-06"
+   "pdf_date": "2026-12-05",
+   "last_changed": "2026-12-09"
   },
   {
    "id": "1228",
@@ -6348,12 +6370,12 @@
    "standings": [
     {
      "team": "松伏FCスポーツ少年団",
-     "win": 7,
-     "draw": 1,
+     "win": 8,
+     "draw": 2,
      "loss": 1,
-     "played": 9,
-     "points": 22,
-     "pdf_points": 22,
+     "played": 11,
+     "points": 26,
+     "pdf_points": 26,
      "rank": 1,
      "h2h": [
       [
@@ -6371,10 +6393,12 @@
        "win"
       ],
       [
-       "win"
+       "win",
+       "draw"
       ],
       [
-       "draw"
+       "draw",
+       "win"
       ],
       [
        "win",
@@ -6397,12 +6421,12 @@
     },
     {
      "team": "FCひまわり",
-     "win": 6,
+     "win": 7,
      "draw": 2,
-     "loss": 1,
-     "played": 9,
-     "points": 20,
-     "pdf_points": 20,
+     "loss": 2,
+     "played": 11,
+     "points": 23,
+     "pdf_points": 23,
      "rank": 2,
      "h2h": [
       null,
@@ -6410,7 +6434,8 @@
        "win"
       ],
       [
-       "draw"
+       "draw",
+       "win"
       ],
       [
        "win"
@@ -6427,7 +6452,8 @@
        "win"
       ],
       [
-       "win"
+       "win",
+       "loss"
       ]
      ],
      "opp_labels": [
@@ -6441,10 +6467,8 @@
       "宮本サッカースポーツ少年団"
      ],
      "pdf_rank": null,
-     "notes": [
-      "tiebreak"
-     ],
-     "note": "tiebreak"
+     "notes": [],
+     "note": null
     },
     {
      "team": "草加ジュニアフットボールクラブプライマリー",
@@ -6454,7 +6478,7 @@
      "played": 9,
      "points": 20,
      "pdf_points": 20,
-     "rank": 2,
+     "rank": 3,
      "h2h": [
       [
        "draw",
@@ -6500,21 +6524,23 @@
     {
      "team": "越谷ウィンSC",
      "win": 6,
-     "draw": 0,
+     "draw": 2,
      "loss": 3,
-     "played": 9,
-     "points": 18,
-     "pdf_points": 18,
-     "rank": 4,
+     "played": 11,
+     "points": 20,
+     "pdf_points": 20,
+     "rank": 3,
      "h2h": [
       [
        "loss"
       ],
       [
-       "loss"
+       "loss",
+       "draw"
       ],
       [
-       "win"
+       "win",
+       "draw"
       ],
       [
        "win"
@@ -6543,21 +6569,24 @@
       "宮本サッカースポーツ少年団"
      ],
      "pdf_rank": null,
-     "notes": [],
-     "note": null
+     "notes": [
+      "tiebreak"
+     ],
+     "note": "tiebreak"
     },
     {
      "team": "大相模サッカースポーツ少年団",
      "win": 4,
-     "draw": 2,
-     "loss": 4,
-     "played": 10,
-     "points": 14,
-     "pdf_points": 14,
+     "draw": 4,
+     "loss": 5,
+     "played": 13,
+     "points": 16,
+     "pdf_points": 16,
      "rank": 5,
      "h2h": [
       [
-       "draw"
+       "draw",
+       "loss"
       ],
       [
        "loss",
@@ -6565,13 +6594,15 @@
       ],
       null,
       [
+       "draw",
        "draw"
       ],
       [
        "loss"
       ],
       [
-       "loss"
+       "loss",
+       "draw"
       ],
       [
        "win",
@@ -6599,11 +6630,11 @@
     {
      "team": "松原フットボールクラブ",
      "win": 2,
-     "draw": 3,
+     "draw": 5,
      "loss": 4,
-     "played": 9,
-     "points": 9,
-     "pdf_points": 9,
+     "played": 11,
+     "points": 11,
+     "pdf_points": 11,
      "rank": 6,
      "h2h": [
       [
@@ -6613,6 +6644,7 @@
        "loss"
       ],
       [
+       "draw",
        "draw"
       ],
       null,
@@ -6628,7 +6660,8 @@
        "win"
       ],
       [
-       "win"
+       "win",
+       "draw"
       ]
      ],
      "opp_labels": [
@@ -6647,16 +6680,17 @@
     },
     {
      "team": "宮本サッカースポーツ少年団",
-     "win": 1,
-     "draw": 1,
+     "win": 2,
+     "draw": 2,
      "loss": 9,
-     "played": 11,
-     "points": 4,
-     "pdf_points": 4,
+     "played": 13,
+     "points": 8,
+     "pdf_points": 8,
      "rank": 7,
      "h2h": [
       [
-       "loss"
+       "loss",
+       "win"
       ],
       [
        "loss",
@@ -6667,7 +6701,8 @@
        "loss"
       ],
       [
-       "loss"
+       "loss",
+       "draw"
       ],
       [
        "loss"
@@ -6700,8 +6735,8 @@
      "team": "吉川ホワイトシャークサッカースポーツ少年団",
      "win": 0,
      "draw": 3,
-     "loss": 9,
-     "played": 12,
+     "loss": 10,
+     "played": 13,
      "points": 3,
      "pdf_points": 3,
      "rank": 8,
@@ -6711,7 +6746,8 @@
        "loss"
       ],
       [
-       "draw"
+       "draw",
+       "loss"
       ],
       [
        "loss",
@@ -6749,8 +6785,8 @@
      "note": null
     }
    ],
-   "pdf_date": "2026-11-07",
-   "last_changed": "2026-11-10"
+   "pdf_date": "2026-12-06",
+   "last_changed": "2026-12-09"
   },
   {
    "id": "1246",
@@ -11290,12 +11326,12 @@
    "standings": [
     {
      "team": "川越ヤンガースサッカー少年団",
-     "win": 12,
+     "win": 13,
      "draw": 1,
      "loss": 2,
-     "played": 15,
-     "points": 37,
-     "pdf_points": 37,
+     "played": 16,
+     "points": 40,
+     "pdf_points": 40,
      "rank": 1,
      "h2h": [
       null,
@@ -11308,6 +11344,7 @@
        "loss"
       ],
       [
+       "win",
        "win"
       ],
       [
@@ -11342,11 +11379,9 @@
       "ＦＣ鶴ヶ島",
       "Ｆｕｔｅｂｏｌ　Ｃｌｕｂｅ　ｄｏ　ＰＡＲＣＥＩＲＯ　Ｊr"
      ],
-     "pdf_rank": null,
-     "notes": [
-      "tiebreak"
-     ],
-     "note": "tiebreak"
+     "pdf_rank": 1,
+     "notes": [],
+     "note": null
     },
     {
      "team": "上新井サッカー少年団",
@@ -11356,7 +11391,7 @@
      "played": 16,
      "points": 37,
      "pdf_points": 37,
-     "rank": 1,
+     "rank": 2,
      "h2h": [
       [
        "loss",
@@ -11403,11 +11438,68 @@
       "ＦＣ鶴ヶ島",
       "Ｆｕｔｅｂｏｌ　Ｃｌｕｂｅ　ｄｏ　ＰＡＲＣＥＩＲＯ　Ｊr"
      ],
-     "pdf_rank": null,
-     "notes": [
-      "tiebreak"
+     "pdf_rank": 2,
+     "notes": [],
+     "note": null
+    },
+    {
+     "team": "東松山東フットボールクラブ",
+     "win": 9,
+     "draw": 3,
+     "loss": 4,
+     "played": 16,
+     "points": 30,
+     "pdf_points": 30,
+     "rank": 3,
+     "h2h": [
+      [
+       "loss",
+       "win"
+      ],
+      [
+       "loss",
+       "loss"
+      ],
+      [
+       "win",
+       "win"
+      ],
+      [
+       "draw",
+       "win"
+      ],
+      null,
+      [
+       "draw",
+       "win"
+      ],
+      [
+       "win",
+       "win"
+      ],
+      [
+       "win",
+       "win"
+      ],
+      [
+       "loss",
+       "draw"
+      ]
      ],
-     "note": "tiebreak"
+     "opp_labels": [
+      "川越ヤンガースサッカー少年団",
+      "上新井サッカー少年団",
+      "ＩＲＵＭＡ　ＣＩＴＹ　Ｆｏｏｔｂａｌｌ　Ｃｌｕｂ",
+      "ＪＦＳＡ　Ｕ１２",
+      "東松山東フットボールクラブ",
+      "フットボールクラブ　コリオーラ",
+      "にっさいＦＣ",
+      "ＦＣ鶴ヶ島",
+      "Ｆｕｔｅｂｏｌ　Ｃｌｕｂｅ　ｄｏ　ＰＡＲＣＥＩＲＯ　Ｊr"
+     ],
+     "pdf_rank": 3,
+     "notes": [],
+     "note": null
     },
     {
      "team": "Ｆｕｔｅｂｏｌ　Ｃｌｕｂｅ　ｄｏ　ＰＡＲＣＥＩＲＯ　Ｊr",
@@ -11417,7 +11509,7 @@
      "played": 16,
      "points": 25,
      "pdf_points": 25,
-     "rank": 3,
+     "rank": 4,
      "h2h": [
       [
        "loss",
@@ -11464,75 +11556,18 @@
       "ＦＣ鶴ヶ島",
       "Ｆｕｔｅｂｏｌ　Ｃｌｕｂｅ　ｄｏ　ＰＡＲＣＥＩＲＯ　Ｊr"
      ],
-     "pdf_rank": null,
-     "notes": [],
-     "note": null
-    },
-    {
-     "team": "東松山東フットボールクラブ",
-     "win": 7,
-     "draw": 3,
-     "loss": 4,
-     "played": 14,
-     "points": 24,
-     "pdf_points": 24,
-     "rank": 4,
-     "h2h": [
-      [
-       "loss",
-       "win"
-      ],
-      [
-       "loss",
-       "loss"
-      ],
-      [
-       "win"
-      ],
-      [
-       "draw",
-       "win"
-      ],
-      null,
-      [
-       "draw",
-       "win"
-      ],
-      [
-       "win"
-      ],
-      [
-       "win",
-       "win"
-      ],
-      [
-       "loss",
-       "draw"
-      ]
-     ],
-     "opp_labels": [
-      "川越ヤンガースサッカー少年団",
-      "上新井サッカー少年団",
-      "ＩＲＵＭＡ　ＣＩＴＹ　Ｆｏｏｔｂａｌｌ　Ｃｌｕｂ",
-      "ＪＦＳＡ　Ｕ１２",
-      "東松山東フットボールクラブ",
-      "フットボールクラブ　コリオーラ",
-      "にっさいＦＣ",
-      "ＦＣ鶴ヶ島",
-      "Ｆｕｔｅｂｏｌ　Ｃｌｕｂｅ　ｄｏ　ＰＡＲＣＥＩＲＯ　Ｊr"
-     ],
-     "pdf_rank": null,
+     "pdf_rank": 4,
      "notes": [],
      "note": null
     },
     {
      "team": "ＩＲＵＭＡ　ＣＩＴＹ　Ｆｏｏｔｂａｌｌ　Ｃｌｕｂ",
-     "win": 6,
+     "win": 7,
      "draw": 3,
-     "loss": 5,
-     "played": 14,
-     "points": 21,
-     "pdf_points": 21,
+     "loss": 6,
+     "played": 16,
+     "points": 24,
+     "pdf_points": 24,
      "rank": 5,
      "h2h": [
       [
@@ -11545,9 +11580,11 @@
       ],
       null,
       [
+       "win",
        "win"
       ],
       [
+       "loss",
        "loss"
       ],
       [
@@ -11578,7 +11615,7 @@
       "ＦＣ鶴ヶ島",
       "Ｆｕｔｅｂｏｌ　Ｃｌｕｂｅ　ｄｏ　ＰＡＲＣＥＩＲＯ　Ｊr"
      ],
-     "pdf_rank": null,
+     "pdf_rank": 5,
      "notes": [],
      "note": null
     },
@@ -11637,7 +11674,7 @@
       "ＦＣ鶴ヶ島",
       "Ｆｕｔｅｂｏｌ　Ｃｌｕｂｅ　ｄｏ　ＰＡＲＣＥＩＲＯ　Ｊr"
      ],
-     "pdf_rank": null,
+     "pdf_rank": 6,
      "notes": [],
      "note": null
     },
@@ -11645,13 +11682,14 @@
      "team": "ＪＦＳＡ　Ｕ１２",
      "win": 5,
      "draw": 2,
-     "loss": 7,
-     "played": 14,
+     "loss": 9,
+     "played": 16,
      "points": 17,
      "pdf_points": 17,
      "rank": 7,
      "h2h": [
       [
+       "loss",
        "loss"
       ],
       [
@@ -11659,6 +11697,7 @@
        "loss"
       ],
       [
+       "loss",
        "loss"
       ],
       null,
@@ -11694,18 +11733,18 @@
       "ＦＣ鶴ヶ島",
       "Ｆｕｔｅｂｏｌ　Ｃｌｕｂｅ　ｄｏ　ＰＡＲＣＥＩＲＯ　Ｊr"
      ],
-     "pdf_rank": null,
+     "pdf_rank": 7,
      "notes": [],
      "note": null
     },
     {
      "team": "にっさいＦＣ",
-     "win": 2,
+     "win": 3,
      "draw": 3,
-     "loss": 9,
-     "played": 14,
-     "points": 9,
-     "pdf_points": 9,
+     "loss": 10,
+     "played": 16,
+     "points": 12,
+     "pdf_points": 12,
      "rank": 8,
      "h2h": [
       [
@@ -11725,6 +11764,7 @@
        "draw"
       ],
       [
+       "loss",
        "loss"
       ],
       [
@@ -11733,6 +11773,7 @@
       ],
       null,
       [
+       "win",
        "win"
       ],
       [
@@ -11751,7 +11792,7 @@
       "ＦＣ鶴ヶ島",
       "Ｆｕｔｅｂｏｌ　Ｃｌｕｂｅ　ｄｏ　ＰＡＲＣＥＩＲＯ　Ｊr"
      ],
-     "pdf_rank": null,
+     "pdf_rank": 8,
      "notes": [],
      "note": null
     },
@@ -11759,8 +11800,8 @@
      "team": "ＦＣ鶴ヶ島",
      "win": 0,
      "draw": 1,
-     "loss": 14,
-     "played": 15,
+     "loss": 15,
+     "played": 16,
      "points": 1,
      "pdf_points": 1,
      "rank": 9,
@@ -11790,6 +11831,7 @@
        "draw"
       ],
       [
+       "loss",
        "loss"
       ],
       null,
@@ -11809,13 +11851,13 @@
       "ＦＣ鶴ヶ島",
       "Ｆｕｔｅｂｏｌ　Ｃｌｕｂｅ　ｄｏ　ＰＡＲＣＥＩＲＯ　Ｊr"
      ],
-     "pdf_rank": null,
+     "pdf_rank": 9,
      "notes": [],
      "note": null
     }
    ],
-   "pdf_date": "2026-11-15",
-   "last_changed": "2026-11-21"
+   "pdf_date": null,
+   "last_changed": "2026-12-09"
   },
   {
    "id": "1245",
@@ -14761,12 +14803,12 @@
     },
     {
      "team": "浦和常盤サッカースポーツ少年団",
-     "win": 9,
+     "win": 10,
      "draw": 2,
      "loss": 1,
-     "played": 12,
-     "points": 29,
-     "pdf_points": 29,
+     "played": 13,
+     "points": 32,
+     "pdf_points": 32,
      "rank": 2,
      "h2h": [
       [
@@ -14774,6 +14816,7 @@
       ],
       null,
       [
+       "win",
        "win"
       ],
       [
@@ -14866,8 +14909,8 @@
      "team": "浦和大和田ジュニアーズサッカースポーツ少年団",
      "win": 5,
      "draw": 1,
-     "loss": 5,
-     "played": 11,
+     "loss": 6,
+     "played": 12,
      "points": 16,
      "pdf_points": 16,
      "rank": 4,
@@ -14876,6 +14919,7 @@
        "win"
       ],
       [
+       "loss",
        "loss"
       ],
       null,
@@ -15121,8 +15165,8 @@
      "note": null
     }
    ],
-   "pdf_date": "2026-11-29",
-   "last_changed": "2026-12-04"
+   "pdf_date": "2026-12-05",
+   "last_changed": "2026-12-09"
   },
   {
    "id": "1258",
@@ -15196,65 +15240,16 @@
      "note": null
     },
     {
-     "team": "FCラソクラーロ",
-     "win": 6,
-     "draw": 2,
-     "loss": 1,
-     "played": 9,
-     "points": 20,
-     "pdf_points": 20,
+     "team": "GRANDE FOOTBALL CLUB U-12",
+     "win": 7,
+     "draw": 3,
+     "loss": 2,
+     "played": 12,
+     "points": 24,
+     "pdf_points": 24,
      "rank": 2,
      "h2h": [
       [
-       "win"
-      ],
-      [
-       "win"
-      ],
-      [
-       "win"
-      ],
-      [
-       "win",
-       "loss"
-      ],
-      [
-       "draw"
-      ],
-      [
-       "draw",
-       "win"
-      ],
-      [
-       "win"
-      ],
-      null
-     ],
-     "opp_labels": [
-      "見沼フットボールクラブ",
-      "浦和尾間木サッカースポーツ少年団",
-      "中島・栄和合同",
-      "南浦和サッカー少年団",
-      "GRANDE FOOTBALL CLUB U-12",
-      "大宮南ウイングスフットボールクラブスポーツ少年団",
-      "大宮北SC",
-      "FCラソクラーロ"
-     ],
-     "pdf_rank": null,
-     "notes": [],
-     "note": null
-    },
-    {
-     "team": "GRANDE FOOTBALL CLUB U-12",
-     "win": 5,
-     "draw": 3,
-     "loss": 2,
-     "played": 10,
-     "points": 18,
-     "pdf_points": 18,
-     "rank": 3,
-     "h2h": [
-      [
        "win",
        "win"
       ],
@@ -15263,6 +15258,7 @@
        "draw"
       ],
       [
+       "win",
        "win"
       ],
       [
@@ -15271,62 +15267,14 @@
       ],
       null,
       [
-       "win"
-      ],
-      [
-       "loss"
-      ],
-      [
-       "draw"
-      ]
-     ],
-     "opp_labels": [
-      "見沼フットボールクラブ",
-      "浦和尾間木サッカースポーツ少年団",
-      "中島・栄和合同",
-      "南浦和サッカー少年団",
-      "GRANDE FOOTBALL CLUB U-12",
-      "大宮南ウイングスフットボールクラブスポーツ少年団",
-      "大宮北SC",
-      "FCラソクラーロ"
-     ],
-     "pdf_rank": null,
-     "notes": [],
-     "note": null
-    },
-    {
-     "team": "大宮北SC",
-     "win": 5,
-     "draw": 1,
-     "loss": 3,
-     "played": 9,
-     "points": 16,
-     "pdf_points": 16,
-     "rank": 4,
-     "h2h": [
-      [
-       "win"
-      ],
-      [
-       "draw"
-      ],
-      [
-       "loss",
-       "loss"
-      ],
-      [
-       "win"
-      ],
-      [
-       "win"
-      ],
-      [
        "win",
        "win"
       ],
-      null,
       [
        "loss"
+      ],
+      [
+       "draw"
       ]
      ],
      "opp_labels": [
@@ -15345,19 +15293,21 @@
     },
     {
      "team": "浦和尾間木サッカースポーツ少年団",
-     "win": 4,
+     "win": 7,
      "draw": 2,
      "loss": 3,
-     "played": 9,
-     "points": 14,
-     "pdf_points": 14,
-     "rank": 5,
+     "played": 12,
+     "points": 23,
+     "pdf_points": 23,
+     "rank": 3,
      "h2h": [
       [
+       "win",
        "win"
       ],
       null,
       [
+       "win",
        "win"
       ],
       [
@@ -15369,6 +15319,7 @@
        "draw"
       ],
       [
+       "win",
        "win"
       ],
       [
@@ -15395,13 +15346,66 @@
      "note": "tiebreak"
     },
     {
-     "team": "大宮南ウイングスフットボールクラブスポーツ少年団",
-     "win": 4,
+     "team": "FCラソクラーロ",
+     "win": 7,
      "draw": 2,
-     "loss": 6,
-     "played": 12,
-     "points": 14,
-     "pdf_points": 14,
+     "loss": 2,
+     "played": 11,
+     "points": 23,
+     "pdf_points": 23,
+     "rank": 3,
+     "h2h": [
+      [
+       "win",
+       "win"
+      ],
+      [
+       "win"
+      ],
+      [
+       "win"
+      ],
+      [
+       "win",
+       "loss"
+      ],
+      [
+       "draw"
+      ],
+      [
+       "draw",
+       "win"
+      ],
+      [
+       "win",
+       "loss"
+      ],
+      null
+     ],
+     "opp_labels": [
+      "見沼フットボールクラブ",
+      "浦和尾間木サッカースポーツ少年団",
+      "中島・栄和合同",
+      "南浦和サッカー少年団",
+      "GRANDE FOOTBALL CLUB U-12",
+      "大宮南ウイングスフットボールクラブスポーツ少年団",
+      "大宮北SC",
+      "FCラソクラーロ"
+     ],
+     "pdf_rank": null,
+     "notes": [
+      "tiebreak"
+     ],
+     "note": "tiebreak"
+    },
+    {
+     "team": "大宮北SC",
+     "win": 7,
+     "draw": 1,
+     "loss": 3,
+     "played": 11,
+     "points": 22,
+     "pdf_points": 22,
      "rank": 5,
      "h2h": [
       [
@@ -15409,6 +15413,58 @@
        "win"
       ],
       [
+       "draw"
+      ],
+      [
+       "loss",
+       "loss"
+      ],
+      [
+       "win"
+      ],
+      [
+       "win"
+      ],
+      [
+       "win",
+       "win"
+      ],
+      null,
+      [
+       "loss",
+       "win"
+      ]
+     ],
+     "opp_labels": [
+      "見沼フットボールクラブ",
+      "浦和尾間木サッカースポーツ少年団",
+      "中島・栄和合同",
+      "南浦和サッカー少年団",
+      "GRANDE FOOTBALL CLUB U-12",
+      "大宮南ウイングスフットボールクラブスポーツ少年団",
+      "大宮北SC",
+      "FCラソクラーロ"
+     ],
+     "pdf_rank": null,
+     "notes": [],
+     "note": null
+    },
+    {
+     "team": "大宮南ウイングスフットボールクラブスポーツ少年団",
+     "win": 4,
+     "draw": 2,
+     "loss": 7,
+     "played": 13,
+     "points": 14,
+     "pdf_points": 14,
+     "rank": 6,
+     "h2h": [
+      [
+       "win",
+       "win"
+      ],
+      [
+       "loss",
        "loss"
       ],
       [
@@ -15443,25 +15499,25 @@
       "FCラソクラーロ"
      ],
      "pdf_rank": null,
-     "notes": [
-      "tiebreak"
-     ],
-     "note": "tiebreak"
+     "notes": [],
+     "note": null
     },
     {
      "team": "中島・栄和合同",
      "win": 2,
-     "draw": 0,
-     "loss": 7,
-     "played": 9,
-     "points": 6,
-     "pdf_points": 6,
+     "draw": 1,
+     "loss": 9,
+     "played": 12,
+     "points": 7,
+     "pdf_points": 7,
      "rank": 7,
      "h2h": [
       [
-       "loss"
+       "loss",
+       "draw"
       ],
       [
+       "loss",
        "loss"
       ],
       null,
@@ -15469,6 +15525,7 @@
        "loss"
       ],
       [
+       "loss",
        "loss"
       ],
       [
@@ -15500,19 +15557,21 @@
     {
      "team": "見沼フットボールクラブ",
      "win": 1,
-     "draw": 0,
-     "loss": 9,
-     "played": 10,
-     "points": 3,
-     "pdf_points": 3,
+     "draw": 1,
+     "loss": 12,
+     "played": 14,
+     "points": 4,
+     "pdf_points": 4,
      "rank": 8,
      "h2h": [
       null,
       [
+       "loss",
        "loss"
       ],
       [
-       "win"
+       "win",
+       "draw"
       ],
       [
        "loss",
@@ -15527,9 +15586,11 @@
        "loss"
       ],
       [
+       "loss",
        "loss"
       ],
       [
+       "loss",
        "loss"
       ]
      ],
@@ -15548,8 +15609,8 @@
      "note": null
     }
    ],
-   "pdf_date": "2026-11-08",
-   "last_changed": "2026-11-21"
+   "pdf_date": "2026-12-06",
+   "last_changed": "2026-12-09"
   },
   {
    "id": "1259",
@@ -17588,38 +17649,31 @@
     "浦和大東サッカースポーツ少年団"
    ],
    "pdf_url": "https://www.saitama-u12.com/files/topics/2433_ext_16_0.pdf",
-   "status": "low_confidence",
+   "status": "ok",
    "standings": [
     {
-     "team": "喜沢サッカースポーツ少年団",
-     "win": 15,
-     "draw": 0,
-     "loss": 0,
-     "played": 15,
-     "points": 45,
-     "pdf_points": 6,
+     "team": "浦和三室サッカースポーツ少年団",
+     "win": 10,
+     "draw": 1,
+     "loss": 1,
+     "played": 12,
+     "points": 31,
+     "pdf_points": 31,
      "rank": 1,
      "h2h": [
       [
-       "win"
-      ],
-      [
        "win",
-       "win"
-      ],
-      [
-       "win",
-       "win"
-      ],
-      [
-       "win",
-       "win"
+       "loss"
       ],
       [
        "win",
        "win"
       ],
       null,
+      [
+       "win",
+       "draw"
+      ],
       [
        "win",
        "win"
@@ -17634,31 +17688,26 @@
       ]
      ],
      "opp_labels": [
-      "ＦＣ宗岡",
-      "蕨中央サッカースポーツ少年団",
-      "蕨北町サッカートルメンタ",
-      "フォルチＦＣジュニア",
-      "新座ストロングサッカークラブ",
-      "喜沢サッカースポーツ少年団",
-      "川口朝日リボルバーサッカー少年団",
-      "ぺルナールＳＣ",
-      "戸田南ＦＣスポーツ少年団"
+      "与野西北サッカースポーツ少年団",
+      "浦和仲町サッカー少年団B",
+      "浦和三室サッカースポーツ少年団",
+      "浦和文蔵サッカースポーツ少年団",
+      "大宮大成サッカースポーツ少年団",
+      "ガナドールFC",
+      "浦和大東サッカースポーツ少年団"
      ],
-     "pdf_rank": 2,
-     "notes": [
-      "mismatch",
-      "rankdiff"
-     ],
-     "note": "mismatch"
+     "pdf_rank": null,
+     "notes": [],
+     "note": null
     },
     {
-     "team": "ＦＣ宗岡",
-     "win": 13,
+     "team": "与野西北サッカースポーツ少年団",
+     "win": 8,
      "draw": 1,
-     "loss": 1,
-     "played": 15,
-     "points": 40,
-     "pdf_points": 6,
+     "loss": 3,
+     "played": 12,
+     "points": 25,
+     "pdf_points": 25,
      "rank": 2,
      "h2h": [
       null,
@@ -17667,63 +17716,53 @@
        "win"
       ],
       [
-       "win",
+       "loss",
+       "win"
+      ],
+      [
+       "loss",
+       "win"
+      ],
+      [
+       "draw",
+       "win"
+      ],
+      [
+       "loss",
        "win"
       ],
       [
        "win",
        "win"
-      ],
-      [
-       "win",
-       "win"
-      ],
-      [
-       "loss"
-      ],
-      [
-       "win",
-       "win"
-      ],
-      [
-       "win",
-       "win"
-      ],
-      [
-       "win",
-       "draw"
       ]
      ],
      "opp_labels": [
-      "ＦＣ宗岡",
-      "蕨中央サッカースポーツ少年団",
-      "蕨北町サッカートルメンタ",
-      "フォルチＦＣジュニア",
-      "新座ストロングサッカークラブ",
-      "喜沢サッカースポーツ少年団",
-      "川口朝日リボルバーサッカー少年団",
-      "ぺルナールＳＣ",
-      "戸田南ＦＣスポーツ少年団"
+      "与野西北サッカースポーツ少年団",
+      "浦和仲町サッカー少年団B",
+      "浦和三室サッカースポーツ少年団",
+      "浦和文蔵サッカースポーツ少年団",
+      "大宮大成サッカースポーツ少年団",
+      "ガナドールFC",
+      "浦和大東サッカースポーツ少年団"
      ],
-     "pdf_rank": 1,
+     "pdf_rank": null,
      "notes": [
-      "mismatch",
-      "rankdiff"
+      "tiebreak"
      ],
-     "note": "mismatch"
+     "note": "tiebreak"
     },
     {
-     "team": "フォルチＦＣジュニア",
-     "win": 9,
-     "draw": 2,
-     "loss": 4,
-     "played": 15,
-     "points": 29,
-     "pdf_points": 3,
-     "rank": 3,
+     "team": "浦和文蔵サッカースポーツ少年団",
+     "win": 8,
+     "draw": 1,
+     "loss": 3,
+     "played": 12,
+     "points": 25,
+     "pdf_points": 25,
+     "rank": 2,
      "h2h": [
       [
-       "loss",
+       "win",
        "loss"
       ],
       [
@@ -17731,7 +17770,8 @@
        "win"
       ],
       [
-       "win"
+       "loss",
+       "draw"
       ],
       null,
       [
@@ -17739,64 +17779,41 @@
        "win"
       ],
       [
-       "loss",
+       "win",
        "loss"
       ],
       [
        "win",
        "win"
-      ],
-      [
-       "win",
-       "draw"
-      ],
-      [
-       "draw",
-       "win"
       ]
      ],
      "opp_labels": [
-      "ＦＣ宗岡",
-      "蕨中央サッカースポーツ少年団",
-      "蕨北町サッカートルメンタ",
-      "フォルチＦＣジュニア",
-      "新座ストロングサッカークラブ",
-      "喜沢サッカースポーツ少年団",
-      "川口朝日リボルバーサッカー少年団",
-      "ぺルナールＳＣ",
-      "戸田南ＦＣスポーツ少年団"
+      "与野西北サッカースポーツ少年団",
+      "浦和仲町サッカー少年団B",
+      "浦和三室サッカースポーツ少年団",
+      "浦和文蔵サッカースポーツ少年団",
+      "大宮大成サッカースポーツ少年団",
+      "ガナドールFC",
+      "浦和大東サッカースポーツ少年団"
      ],
-     "pdf_rank": 4,
+     "pdf_rank": null,
      "notes": [
-      "mismatch",
-      "rankdiff"
+      "tiebreak"
      ],
-     "note": "mismatch"
+     "note": "tiebreak"
     },
     {
-     "team": "戸田南ＦＣスポーツ少年団",
-     "win": 8,
-     "draw": 3,
-     "loss": 4,
-     "played": 15,
-     "points": 27,
-     "pdf_points": 3,
+     "team": "ガナドールFC",
+     "win": 5,
+     "draw": 1,
+     "loss": 5,
+     "played": 11,
+     "points": 16,
+     "pdf_points": 16,
      "rank": 4,
      "h2h": [
       [
-       "loss",
-       "draw"
-      ],
-      [
        "win",
-       "draw"
-      ],
-      [
-       "win",
-       "win"
-      ],
-      [
-       "draw",
        "loss"
       ],
       [
@@ -17808,101 +17825,88 @@
        "loss"
       ],
       [
-       "win",
-       "win"
-      ],
-      [
-       "win"
-      ],
-      null
-     ],
-     "opp_labels": [
-      "ＦＣ宗岡",
-      "蕨中央サッカースポーツ少年団",
-      "蕨北町サッカートルメンタ",
-      "フォルチＦＣジュニア",
-      "新座ストロングサッカークラブ",
-      "喜沢サッカースポーツ少年団",
-      "川口朝日リボルバーサッカー少年団",
-      "ぺルナールＳＣ",
-      "戸田南ＦＣスポーツ少年団"
-     ],
-     "pdf_rank": 3,
-     "notes": [
-      "mismatch",
-      "rankdiff"
-     ],
-     "note": "mismatch"
-    },
-    {
-     "team": "ぺルナールＳＣ",
-     "win": 6,
-     "draw": 2,
-     "loss": 7,
-     "played": 15,
-     "points": 20,
-     "pdf_points": 3,
-     "rank": 5,
-     "h2h": [
-      [
        "loss",
-       "loss"
-      ],
-      [
-       "win",
-       "win"
-      ],
-      [
-       "win",
        "win"
       ],
       [
        "loss",
        "draw"
-      ],
-      [
-       "draw",
-       "loss"
-      ],
-      [
-       "loss",
-       "loss"
-      ],
-      [
-       "win",
-       "win"
       ],
       null,
       [
+       "win"
+      ]
+     ],
+     "opp_labels": [
+      "与野西北サッカースポーツ少年団",
+      "浦和仲町サッカー少年団B",
+      "浦和三室サッカースポーツ少年団",
+      "浦和文蔵サッカースポーツ少年団",
+      "大宮大成サッカースポーツ少年団",
+      "ガナドールFC",
+      "浦和大東サッカースポーツ少年団"
+     ],
+     "pdf_rank": null,
+     "notes": [],
+     "note": null
+    },
+    {
+     "team": "大宮大成サッカースポーツ少年団",
+     "win": 3,
+     "draw": 3,
+     "loss": 6,
+     "played": 12,
+     "points": 12,
+     "pdf_points": 12,
+     "rank": 5,
+     "h2h": [
+      [
+       "draw",
+       "loss"
+      ],
+      [
+       "win",
+       "draw"
+      ],
+      [
+       "loss",
+       "loss"
+      ],
+      [
+       "loss",
+       "loss"
+      ],
+      null,
+      [
+       "win",
+       "draw"
+      ],
+      [
+       "win",
        "loss"
       ]
      ],
      "opp_labels": [
-      "ＦＣ宗岡",
-      "蕨中央サッカースポーツ少年団",
-      "蕨北町サッカートルメンタ",
-      "フォルチＦＣジュニア",
-      "新座ストロングサッカークラブ",
-      "喜沢サッカースポーツ少年団",
-      "川口朝日リボルバーサッカー少年団",
-      "ぺルナールＳＣ",
-      "戸田南ＦＣスポーツ少年団"
+      "与野西北サッカースポーツ少年団",
+      "浦和仲町サッカー少年団B",
+      "浦和三室サッカースポーツ少年団",
+      "浦和文蔵サッカースポーツ少年団",
+      "大宮大成サッカースポーツ少年団",
+      "ガナドールFC",
+      "浦和大東サッカースポーツ少年団"
      ],
-     "pdf_rank": 6,
-     "notes": [
-      "mismatch",
-      "rankdiff"
-     ],
-     "note": "mismatch"
+     "pdf_rank": null,
+     "notes": [],
+     "note": null
     },
     {
-     "team": "新座ストロングサッカークラブ",
-     "win": 6,
-     "draw": 1,
+     "team": "浦和大東サッカースポーツ少年団",
+     "win": 3,
+     "draw": 0,
      "loss": 8,
-     "played": 15,
-     "points": 19,
-     "pdf_points": 3,
+     "played": 11,
+     "points": 9,
+     "pdf_points": 9,
      "rank": 6,
      "h2h": [
       [
@@ -17910,9 +17914,6 @@
        "loss"
       ],
       [
-       "win"
-      ],
-      [
        "win",
        "win"
       ],
@@ -17920,136 +17921,50 @@
        "loss",
        "loss"
       ],
-      null,
       [
        "loss",
        "loss"
       ],
       [
-       "win",
-       "win"
-      ],
-      [
-       "draw",
-       "win"
-      ],
-      [
        "loss",
+       "win"
+      ],
+      [
        "loss"
-      ]
+      ],
+      null
      ],
      "opp_labels": [
-      "ＦＣ宗岡",
-      "蕨中央サッカースポーツ少年団",
-      "蕨北町サッカートルメンタ",
-      "フォルチＦＣジュニア",
-      "新座ストロングサッカークラブ",
-      "喜沢サッカースポーツ少年団",
-      "川口朝日リボルバーサッカー少年団",
-      "ぺルナールＳＣ",
-      "戸田南ＦＣスポーツ少年団"
+      "与野西北サッカースポーツ少年団",
+      "浦和仲町サッカー少年団B",
+      "浦和三室サッカースポーツ少年団",
+      "浦和文蔵サッカースポーツ少年団",
+      "大宮大成サッカースポーツ少年団",
+      "ガナドールFC",
+      "浦和大東サッカースポーツ少年団"
      ],
-     "pdf_rank": 5,
-     "notes": [
-      "mismatch",
-      "rankdiff"
-     ],
-     "note": "mismatch"
+     "pdf_rank": null,
+     "notes": [],
+     "note": null
     },
     {
-     "team": "蕨北町サッカートルメンタ",
-     "win": 2,
-     "draw": 2,
+     "team": "浦和仲町サッカー少年団B",
+     "win": 0,
+     "draw": 1,
      "loss": 11,
-     "played": 15,
-     "points": 8,
-     "pdf_points": 8,
+     "played": 12,
+     "points": 1,
+     "pdf_points": 1,
      "rank": 7,
      "h2h": [
       [
        "loss",
        "loss"
       ],
-      [
-       "win",
-       "draw"
-      ],
-      null,
-      [
-       "loss"
-      ],
-      [
-       "loss",
-       "loss"
-      ],
-      [
-       "loss",
-       "loss"
-      ],
-      [
-       "draw",
-       "win"
-      ],
-      [
-       "loss",
-       "loss"
-      ],
-      [
-       "loss",
-       "loss"
-      ]
-     ],
-     "opp_labels": [
-      "ＦＣ宗岡",
-      "蕨中央サッカースポーツ少年団",
-      "蕨北町サッカートルメンタ",
-      "フォルチＦＣジュニア",
-      "新座ストロングサッカークラブ",
-      "喜沢サッカースポーツ少年団",
-      "川口朝日リボルバーサッカー少年団",
-      "ぺルナールＳＣ",
-      "戸田南ＦＣスポーツ少年団"
-     ],
-     "pdf_rank": 8,
-     "notes": [
-      "rankdiff",
-      "tiebreak"
-     ],
-     "note": "rankdiff"
-    },
-    {
-     "team": "蕨中央サッカースポーツ少年団",
-     "win": 2,
-     "draw": 2,
-     "loss": 11,
-     "played": 15,
-     "points": 8,
-     "pdf_points": 8,
-     "rank": 8,
-     "h2h": [
-      [
-       "loss",
-       "loss"
-      ],
       null,
       [
        "loss",
-       "win"
-      ],
-      [
-       "loss",
        "loss"
-      ],
-      [
-       "loss"
-      ],
-      [
-       "loss",
-       "loss"
-      ],
-      [
-       "draw",
-       "win"
       ],
       [
        "loss",
@@ -18058,61 +17973,7 @@
       [
        "loss",
        "draw"
-      ]
-     ],
-     "opp_labels": [
-      "ＦＣ宗岡",
-      "蕨中央サッカースポーツ少年団",
-      "蕨北町サッカートルメンタ",
-      "フォルチＦＣジュニア",
-      "新座ストロングサッカークラブ",
-      "喜沢サッカースポーツ少年団",
-      "川口朝日リボルバーサッカー少年団",
-      "ぺルナールＳＣ",
-      "戸田南ＦＣスポーツ少年団"
-     ],
-     "pdf_rank": 9,
-     "notes": [
-      "rankdiff",
-      "tiebreak"
-     ],
-     "note": "rankdiff"
-    },
-    {
-     "team": "川口朝日リボルバーサッカー少年団",
-     "win": 0,
-     "draw": 2,
-     "loss": 14,
-     "played": 16,
-     "points": 2,
-     "pdf_points": 3,
-     "rank": 9,
-     "h2h": [
-      [
-       "loss",
-       "loss"
       ],
-      [
-       "draw",
-       "loss"
-      ],
-      [
-       "draw",
-       "loss"
-      ],
-      [
-       "loss",
-       "loss"
-      ],
-      [
-       "loss",
-       "loss"
-      ],
-      [
-       "loss",
-       "loss"
-      ],
-      null,
       [
        "loss",
        "loss"
@@ -18123,26 +17984,21 @@
       ]
      ],
      "opp_labels": [
-      "ＦＣ宗岡",
-      "蕨中央サッカースポーツ少年団",
-      "蕨北町サッカートルメンタ",
-      "フォルチＦＣジュニア",
-      "新座ストロングサッカークラブ",
-      "喜沢サッカースポーツ少年団",
-      "川口朝日リボルバーサッカー少年団",
-      "ぺルナールＳＣ",
-      "戸田南ＦＣスポーツ少年団"
+      "与野西北サッカースポーツ少年団",
+      "浦和仲町サッカー少年団B",
+      "浦和三室サッカースポーツ少年団",
+      "浦和文蔵サッカースポーツ少年団",
+      "大宮大成サッカースポーツ少年団",
+      "ガナドールFC",
+      "浦和大東サッカースポーツ少年団"
      ],
-     "pdf_rank": 7,
-     "notes": [
-      "mismatch",
-      "rankdiff"
-     ],
-     "note": "mismatch"
+     "pdf_rank": null,
+     "notes": [],
+     "note": null
     }
    ],
-   "pdf_date": "2026-11-15",
-   "last_changed": "2026-12-04"
+   "pdf_date": "2026-12-05",
+   "last_changed": "2026-12-09"
   },
   {
    "id": "1265",
@@ -24435,12 +24291,12 @@
     },
     {
      "team": "川越女子ジュニアサッカークラブ",
-     "win": 5,
+     "win": 6,
      "draw": 5,
      "loss": 5,
-     "played": 15,
-     "points": 20,
-     "pdf_points": 20,
+     "played": 16,
+     "points": 23,
+     "pdf_points": 23,
      "rank": 5,
      "h2h": [
       [
@@ -24465,6 +24321,7 @@
        "loss"
       ],
       [
+       "win",
        "win"
       ],
       [
@@ -24552,8 +24409,8 @@
      "team": "FCスペラールtoda",
      "win": 3,
      "draw": 2,
-     "loss": 9,
-     "played": 14,
+     "loss": 10,
+     "played": 15,
      "points": 11,
      "pdf_points": 11,
      "rank": 7,
@@ -24563,6 +24420,7 @@
        "loss"
       ],
       [
+       "loss",
        "loss"
       ],
       [
@@ -24722,8 +24580,8 @@
      "note": null
     }
    ],
-   "pdf_date": "2026-11-29",
-   "last_changed": "2026-12-04"
+   "pdf_date": "2026-12-05",
+   "last_changed": "2026-12-09"
   }
  ]
 }
