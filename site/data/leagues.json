@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T14:16:19.921387+09:00",
+ "generated_at": "2026-12-10T18:10:03.667435+09:00",
  "source": "https://www.saitama-u12.com/league/",
  "leagues": [
   {
@@ -10428,6 +10428,60 @@
    "status": "ok",
    "standings": [
     {
+     "team": "金山ＦＣ",
+     "win": 11,
+     "draw": 2,
+     "loss": 1,
+     "played": 14,
+     "points": 35,
+     "pdf_points": 35,
+     "rank": 1,
+     "h2h": [
+      [
+       "draw",
+       "loss"
+      ],
+      null,
+      [
+       "win",
+       "win"
+      ],
+      [
+       "win",
+       "draw"
+      ],
+      [
+       "win",
+       "win"
+      ],
+      [
+       "win",
+       "win"
+      ],
+      [
+       "win",
+       "win"
+      ],
+      [
+       "win",
+       "win"
+      ]
+     ],
+     "opp_labels": [
+      "レアル狭山ＦＣ　レッド",
+      "金山ＦＣ",
+      "ネクサスＳＶ",
+      "川越福原ＳＣ　Ｕ－１２　ネイビー",
+      "藤沢東サッカースポーツ少年団",
+      "勝呂ＦＣ",
+      "飯能ジュニアサッカースポーツ少年団",
+      "西富サッカークラブ"
+     ],
+     "pdf_rank": 1,
+     "notes": [],
+     "note": null
+    },
+    {
      "team": "レアル狭山ＦＣ　レッド",
      "win": 10,
      "draw": 4,
@@ -10435,67 +10489,21 @@
      "played": 14,
      "points": 34,
      "pdf_points": 34,
-     "rank": 1,
-     "h2h": [
-      null,
-      [
-       "draw",
-       "win"
-      ],
-      [
-       "win",
-       "win"
-      ],
-      [
-       "draw",
-       "draw"
-      ],
-      [
-       "win",
-       "win"
-      ],
-      [
-       "win",
-       "draw"
-      ],
-      [
-       "win",
-       "win"
-      ],
-      [
-       "win",
-       "win"
-      ]
-     ],
-     "opp_labels": [
-      "レアル狭山ＦＣ　レッド",
-      "金山ＦＣ",
-      "ネクサスＳＶ",
-      "川越福原ＳＣ　Ｕ－１２　ネイビー",
-      "藤沢東サッカースポーツ少年団",
-      "勝呂ＦＣ",
-      "飯能ジュニアサッカースポーツ少年団",
-      "西富サッカークラブ"
-     ],
-     "pdf_rank": null,
-     "notes": [],
-     "note": null
-    },
-    {
-     "team": "金山ＦＣ",
-     "win": 9,
-     "draw": 2,
-     "loss": 1,
-     "played": 12,
-     "points": 29,
-     "pdf_points": 29,
      "rank": 2,
      "h2h": [
+      null,
       [
        "draw",
-       "loss"
+       "win"
       ],
-      null,
+      [
+       "win",
+       "win"
+      ],
+      [
+       "draw",
+       "draw"
+      ],
       [
        "win",
        "win"
@@ -10505,17 +10513,11 @@
        "draw"
       ],
       [
-       "win"
-      ],
-      [
        "win",
        "win"
       ],
       [
        "win",
-       "win"
-      ],
-      [
        "win"
       ]
      ],
@@ -10529,72 +10531,19 @@
       "飯能ジュニアサッカースポーツ少年団",
       "西富サッカークラブ"
      ],
-     "pdf_rank": null,
-     "notes": [],
-     "note": null
-    },
-    {
-     "team": "川越福原ＳＣ　Ｕ－１２　ネイビー",
-     "win": 6,
-     "draw": 4,
-     "loss": 3,
-     "played": 13,
-     "points": 22,
-     "pdf_points": 22,
-     "rank": 3,
-     "h2h": [
-      [
-       "draw",
-       "draw"
-      ],
-      [
-       "loss",
-       "draw"
-      ],
-      [
-       "draw",
-       "win"
-      ],
-      null,
-      [
-       "loss",
-       "win"
-      ],
-      [
-       "win",
-       "win"
-      ],
-      [
-       "win"
-      ],
-      [
-       "loss",
-       "win"
-      ]
-     ],
-     "opp_labels": [
-      "レアル狭山ＦＣ　レッド",
-      "金山ＦＣ",
-      "ネクサスＳＶ",
-      "川越福原ＳＣ　Ｕ－１２　ネイビー",
-      "藤沢東サッカースポーツ少年団",
-      "勝呂ＦＣ",
-      "飯能ジュニアサッカースポーツ少年団",
-      "西富サッカークラブ"
-     ],
-     "pdf_rank": null,
+     "pdf_rank": 2,
      "notes": [],
      "note": null
     },
     {
      "team": "ネクサスＳＶ",
-     "win": 5,
+     "win": 7,
      "draw": 2,
      "loss": 5,
-     "played": 12,
-     "points": 17,
-     "pdf_points": 17,
-     "rank": 4,
+     "played": 14,
+     "points": 23,
+     "pdf_points": 23,
+     "rank": 3,
      "h2h": [
       [
        "loss",
@@ -10610,6 +10559,7 @@
        "loss"
       ],
       [
+       "win",
        "win"
       ],
       [
@@ -10617,7 +10567,8 @@
        "win"
       ],
       [
-       "draw"
+       "draw",
+       "win"
       ],
       [
        "win",
@@ -10634,18 +10585,76 @@
       "飯能ジュニアサッカースポーツ少年団",
       "西富サッカークラブ"
      ],
-     "pdf_rank": null,
-     "notes": [],
-     "note": null
+     "pdf_rank": 3,
+     "notes": [
+      "tiebreak"
+     ],
+     "note": "tiebreak"
+    },
+    {
+     "team": "川越福原ＳＣ　Ｕ－１２　ネイビー",
+     "win": 6,
+     "draw": 5,
+     "loss": 3,
+     "played": 14,
+     "points": 23,
+     "pdf_points": 23,
+     "rank": 4,
+     "h2h": [
+      [
+       "draw",
+       "draw"
+      ],
+      [
+       "loss",
+       "draw"
+      ],
+      [
+       "draw",
+       "win"
+      ],
+      null,
+      [
+       "loss",
+       "win"
+      ],
+      [
+       "win",
+       "win"
+      ],
+      [
+       "win",
+       "draw"
+      ],
+      [
+       "loss",
+       "win"
+      ]
+     ],
+     "opp_labels": [
+      "レアル狭山ＦＣ　レッド",
+      "金山ＦＣ",
+      "ネクサスＳＶ",
+      "川越福原ＳＣ　Ｕ－１２　ネイビー",
+      "藤沢東サッカースポーツ少年団",
+      "勝呂ＦＣ",
+      "飯能ジュニアサッカースポーツ少年団",
+      "西富サッカークラブ"
+     ],
+     "pdf_rank": 4,
+     "notes": [
+      "tiebreak"
+     ],
+     "note": "tiebreak"
     },
     {
      "team": "飯能ジュニアサッカースポーツ少年団",
      "win": 4,
-     "draw": 4,
-     "loss": 4,
-     "played": 12,
-     "points": 16,
-     "pdf_points": 16,
+     "draw": 5,
+     "loss": 5,
+     "played": 14,
+     "points": 17,
+     "pdf_points": 17,
      "rank": 5,
      "h2h": [
       [
@@ -10657,9 +10666,11 @@
        "loss"
       ],
       [
-       "draw"
+       "draw",
+       "loss"
       ],
       [
+       "draw",
        "draw"
       ],
       [
@@ -10686,7 +10697,7 @@
       "飯能ジュニアサッカースポーツ少年団",
       "西富サッカークラブ"
      ],
-     "pdf_rank": null,
+     "pdf_rank": 5,
      "notes": [],
      "note": null
     },
@@ -10740,7 +10751,7 @@
       "飯能ジュニアサッカースポーツ少年団",
       "西富サッカークラブ"
      ],
-     "pdf_rank": null,
+     "pdf_rank": 6,
      "notes": [],
      "note": null
     },
@@ -10748,8 +10759,8 @@
      "team": "藤沢東サッカースポーツ少年団",
      "win": 3,
      "draw": 1,
-     "loss": 8,
-     "played": 12,
+     "loss": 10,
+     "played": 14,
      "points": 10,
      "pdf_points": 10,
      "rank": 7,
@@ -10759,9 +10770,11 @@
        "loss"
       ],
       [
+       "loss",
        "loss"
       ],
       [
+       "loss",
        "loss"
       ],
       [
@@ -10792,7 +10805,7 @@
       "飯能ジュニアサッカースポーツ少年団",
       "西富サッカークラブ"
      ],
-     "pdf_rank": null,
+     "pdf_rank": 7,
      "notes": [],
      "note": null
     },
@@ -10800,8 +10813,8 @@
      "team": "西富サッカークラブ",
      "win": 0,
      "draw": 1,
-     "loss": 12,
-     "played": 13,
+     "loss": 13,
+     "played": 14,
      "points": 1,
      "pdf_points": 1,
      "rank": 8,
@@ -10811,6 +10824,7 @@
        "loss"
       ],
       [
+       "loss",
        "loss"
       ],
       [
@@ -10845,13 +10859,13 @@
       "飯能ジュニアサッカースポーツ少年団",
       "西富サッカークラブ"
      ],
-     "pdf_rank": null,
+     "pdf_rank": 8,
      "notes": [],
      "note": null
     }
    ],
-   "pdf_date": "2026-11-15",
-   "last_changed": "2026-11-29"
+   "pdf_date": null,
+   "last_changed": "2026-12-10"
   },
   {
    "id": "1243",
@@ -10873,12 +10887,12 @@
    "standings": [
     {
      "team": "FCアルベスタ小川スポーツ少年団",
-     "win": 13,
+     "win": 14,
      "draw": 0,
      "loss": 0,
-     "played": 13,
-     "points": 39,
-     "pdf_points": 39,
+     "played": 14,
+     "points": 42,
+     "pdf_points": 42,
      "rank": 1,
      "h2h": [
       [
@@ -10895,6 +10909,7 @@
       ],
       null,
       [
+       "win",
        "win"
       ],
       [
@@ -10920,7 +10935,7 @@
       "川越バッファローサッカー少年団",
       "川越岡田サッカースポーツ少年団"
      ],
-     "pdf_rank": null,
+     "pdf_rank": 1,
      "notes": [],
      "note": null
     },
@@ -10928,8 +10943,8 @@
      "team": "加治フォルテス",
      "win": 9,
      "draw": 1,
-     "loss": 3,
-     "played": 13,
+     "loss": 4,
+     "played": 14,
      "points": 28,
      "pdf_points": 28,
      "rank": 2,
@@ -10947,6 +10962,7 @@
        "win"
       ],
       [
+       "loss",
        "loss"
       ],
       null,
@@ -10973,7 +10989,7 @@
       "川越バッファローサッカー少年団",
       "川越岡田サッカースポーツ少年団"
      ],
-     "pdf_rank": null,
+     "pdf_rank": 2,
      "notes": [],
      "note": null
     },
@@ -11027,7 +11043,7 @@
       "川越バッファローサッカー少年団",
       "川越岡田サッカースポーツ少年団"
      ],
-     "pdf_rank": null,
+     "pdf_rank": 3,
      "notes": [],
      "note": null
     },
@@ -11081,7 +11097,7 @@
       "川越バッファローサッカー少年団",
       "川越岡田サッカースポーツ少年団"
      ],
-     "pdf_rank": null,
+     "pdf_rank": 4,
      "notes": [],
      "note": null
     },
@@ -11135,7 +11151,7 @@
       "川越バッファローサッカー少年団",
       "川越岡田サッカースポーツ少年団"
      ],
-     "pdf_rank": null,
+     "pdf_rank": 5,
      "notes": [],
      "note": null
     },
@@ -11189,7 +11205,7 @@
       "川越バッファローサッカー少年団",
       "川越岡田サッカースポーツ少年団"
      ],
-     "pdf_rank": null,
+     "pdf_rank": 6,
      "notes": [],
      "note": null
     },
@@ -11243,7 +11259,7 @@
       "川越バッファローサッカー少年団",
       "川越岡田サッカースポーツ少年団"
      ],
-     "pdf_rank": null,
+     "pdf_rank": 7,
      "notes": [],
      "note": null
     },
@@ -11297,13 +11313,13 @@
       "川越バッファローサッカー少年団",
       "川越岡田サッカースポーツ少年団"
      ],
-     "pdf_rank": null,
+     "pdf_rank": 8,
      "notes": [],
      "note": null
     }
    ],
-   "pdf_date": "2026-11-15",
-   "last_changed": "2026-11-21"
+   "pdf_date": null,
+   "last_changed": "2026-12-10"
   },
   {
    "id": "1244",
@@ -12439,13 +12455,13 @@
    "status": "ok",
    "standings": [
     {
-     "team": "はくつるフットボールクラブ",
-     "win": 7,
-     "draw": 1,
-     "loss": 2,
+     "team": "プログレッソサッカークラブ",
+     "win": 8,
+     "draw": 2,
+     "loss": 0,
      "played": 10,
-     "points": 22,
-     "pdf_points": 22,
+     "points": 26,
+     "pdf_points": 26,
      "rank": 1,
      "h2h": [
       [
@@ -12457,59 +12473,14 @@
        "win"
       ],
       [
-       "loss",
-       "win"
-      ],
-      [
-       "win",
-       "loss"
-      ],
-      [
-       "win"
-      ],
-      null,
-      [
-       "draw"
-      ]
-     ],
-     "opp_labels": [
-      "Ｉｆ Ｌｅｖａｎｔｅ Ｆｕｔｅｂｏｌ Ｃｌｕｂｅ",
-      "上尾東サッカースポーツ少年団",
-      "戸田二サッカースポーツ少年団",
-      "RCDエスパニョールジャパンアカデミー",
-      "ＦＣ KILONGA",
-      "はくつるフットボールクラブ",
-      "プログレッソサッカークラブ"
-     ],
-     "pdf_rank": null,
-     "notes": [],
-     "note": null
-    },
-    {
-     "team": "プログレッソサッカークラブ",
-     "win": 6,
-     "draw": 2,
-     "loss": 0,
-     "played": 8,
-     "points": 20,
-     "pdf_points": 20,
-     "rank": 2,
-     "h2h": [
-      [
-       "win",
-       "win"
-      ],
-      [
-       "win",
-       "win"
-      ],
-      [
        "draw"
       ],
       [
+       "win",
        "win"
       ],
       [
+       "win",
        "win"
       ],
       [
@@ -12531,13 +12502,61 @@
      "note": null
     },
     {
+     "team": "はくつるフットボールクラブ",
+     "win": 8,
+     "draw": 1,
+     "loss": 2,
+     "played": 11,
+     "points": 25,
+     "pdf_points": 25,
+     "rank": 2,
+     "h2h": [
+      [
+       "win",
+       "win"
+      ],
+      [
+       "win",
+       "win"
+      ],
+      [
+       "loss",
+       "win"
+      ],
+      [
+       "win",
+       "loss"
+      ],
+      [
+       "win",
+       "win"
+      ],
+      null,
+      [
+       "draw"
+      ]
+     ],
+     "opp_labels": [
+      "Ｉｆ Ｌｅｖａｎｔｅ Ｆｕｔｅｂｏｌ Ｃｌｕｂｅ",
+      "上尾東サッカースポーツ少年団",
+      "戸田二サッカースポーツ少年団",
+      "RCDエスパニョールジャパンアカデミー",
+      "ＦＣ KILONGA",
+      "はくつるフットボールクラブ",
+      "プログレッソサッカークラブ"
+     ],
+     "pdf_rank": null,
+     "notes": [],
+     "note": null
+    },
+    {
      "team": "RCDエスパニョールジャパンアカデミー",
-     "win": 6,
+     "win": 7,
      "draw": 0,
-     "loss": 4,
-     "played": 10,
-     "points": 18,
-     "pdf_points": 18,
+     "loss": 5,
+     "played": 12,
+     "points": 21,
+     "pdf_points": 21,
      "rank": 3,
      "h2h": [
       [
@@ -12545,7 +12564,8 @@
        "win"
       ],
       [
-       "loss"
+       "loss",
+       "win"
       ],
       [
        "loss",
@@ -12561,6 +12581,7 @@
        "win"
       ],
       [
+       "loss",
        "loss"
       ]
      ],
@@ -12579,12 +12600,12 @@
     },
     {
      "team": "戸田二サッカースポーツ少年団",
-     "win": 5,
+     "win": 6,
      "draw": 2,
      "loss": 3,
-     "played": 10,
-     "points": 17,
-     "pdf_points": 17,
+     "played": 11,
+     "points": 20,
+     "pdf_points": 20,
      "rank": 4,
      "h2h": [
       [
@@ -12592,6 +12613,7 @@
        "draw"
       ],
       [
+       "win",
        "win"
       ],
       null,
@@ -12609,51 +12631,6 @@
       ],
       [
        "draw"
-      ]
-     ],
-     "opp_labels": [
-      "Ｉｆ Ｌｅｖａｎｔｅ Ｆｕｔｅｂｏｌ Ｃｌｕｂｅ",
-      "上尾東サッカースポーツ少年団",
-      "戸田二サッカースポーツ少年団",
-      "RCDエスパニョールジャパンアカデミー",
-      "ＦＣ KILONGA",
-      "はくつるフットボールクラブ",
-      "プログレッソサッカークラブ"
-     ],
-     "pdf_rank": null,
-     "notes": [],
-     "note": null
-    },
-    {
-     "team": "ＦＣ KILONGA",
-     "win": 2,
-     "draw": 1,
-     "loss": 5,
-     "played": 8,
-     "points": 7,
-     "pdf_points": 7,
-     "rank": 5,
-     "h2h": [
-      [
-       "draw"
-      ],
-      [
-       "win"
-      ],
-      [
-       "win",
-       "loss"
-      ],
-      [
-       "loss",
-       "loss"
-      ],
-      null,
-      [
-       "loss"
-      ],
-      [
-       "loss"
       ]
      ],
      "opp_labels": [
@@ -12671,16 +12648,17 @@
     },
     {
      "team": "Ｉｆ Ｌｅｖａｎｔｅ Ｆｕｔｅｂｏｌ Ｃｌｕｂｅ",
-     "win": 1,
-     "draw": 2,
+     "win": 2,
+     "draw": 3,
      "loss": 7,
-     "played": 10,
-     "points": 5,
-     "pdf_points": 5,
-     "rank": 6,
+     "played": 12,
+     "points": 9,
+     "pdf_points": 9,
+     "rank": 5,
      "h2h": [
       null,
       [
+       "win",
        "win"
       ],
       [
@@ -12692,6 +12670,7 @@
        "loss"
       ],
       [
+       "draw",
        "draw"
       ],
       [
@@ -12713,31 +12692,88 @@
       "プログレッソサッカークラブ"
      ],
      "pdf_rank": null,
-     "notes": [],
-     "note": null
+     "notes": [
+      "tiebreak"
+     ],
+     "note": "tiebreak"
     },
     {
-     "team": "上尾東サッカースポーツ少年団",
-     "win": 1,
-     "draw": 0,
+     "team": "ＦＣ KILONGA",
+     "win": 2,
+     "draw": 3,
      "loss": 7,
-     "played": 8,
-     "points": 3,
-     "pdf_points": 3,
-     "rank": 7,
+     "played": 12,
+     "points": 9,
+     "pdf_points": 9,
+     "rank": 5,
      "h2h": [
       [
+       "draw",
+       "draw"
+      ],
+      [
+       "win",
+       "draw"
+      ],
+      [
+       "win",
+       "loss"
+      ],
+      [
+       "loss",
        "loss"
       ],
       null,
       [
+       "loss",
        "loss"
       ],
       [
-       "win"
+       "loss",
+       "loss"
+      ]
+     ],
+     "opp_labels": [
+      "Ｉｆ Ｌｅｖａｎｔｅ Ｆｕｔｅｂｏｌ Ｃｌｕｂｅ",
+      "上尾東サッカースポーツ少年団",
+      "戸田二サッカースポーツ少年団",
+      "RCDエスパニョールジャパンアカデミー",
+      "ＦＣ KILONGA",
+      "はくつるフットボールクラブ",
+      "プログレッソサッカークラブ"
+     ],
+     "pdf_rank": null,
+     "notes": [
+      "tiebreak"
+     ],
+     "note": "tiebreak"
+    },
+    {
+     "team": "上尾東サッカースポーツ少年団",
+     "win": 1,
+     "draw": 1,
+     "loss": 10,
+     "played": 12,
+     "points": 4,
+     "pdf_points": 4,
+     "rank": 7,
+     "h2h": [
+      [
+       "loss",
+       "loss"
+      ],
+      null,
+      [
+       "loss",
+       "loss"
       ],
       [
+       "win",
        "loss"
+      ],
+      [
+       "loss",
+       "draw"
       ],
       [
        "loss",
@@ -12762,8 +12798,8 @@
      "note": null
     }
    ],
-   "pdf_date": "2026-10-25",
-   "last_changed": "2026-11-07"
+   "pdf_date": "2026-12-06",
+   "last_changed": "2026-12-10"
   },
   {
    "id": "1388",
