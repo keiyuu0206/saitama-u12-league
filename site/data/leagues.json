@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:12:28.780851+09:00",
+ "generated_at": "2026-12-16T18:23:51.762437+09:00",
  "source": "https://www.saitama-u12.com/league/",
  "leagues": [
   {
@@ -23,30 +23,35 @@
    "status": "ok",
    "standings": [
     {
-     "team": "RB大宮アルディージャU-12",
-     "win": 10,
+     "team": "浦和レッドダイヤモンズジュニア",
+     "win": 11,
      "draw": 2,
      "loss": 3,
-     "played": 15,
-     "points": 32,
-     "pdf_points": 32,
+     "played": 16,
+     "points": 35,
+     "pdf_points": 35,
      "rank": 1,
      "h2h": [
       [
-       "win"
-      ],
-      null,
-      [
-       "draw",
-       "win"
-      ],
-      [
+       "win",
        "loss"
+      ],
+      [
+       "loss",
+       "win"
+      ],
+      [
+       "win"
       ],
       [
        "win",
        "win"
       ],
+      [
+       "win",
+       "draw"
+      ],
+      null,
       [
        "win"
       ],
@@ -61,10 +66,6 @@
       [
        "win",
        "win"
-      ],
-      [
-       "win",
-       "loss"
       ]
      ],
      "opp_labels": [
@@ -84,144 +85,21 @@
      "note": null
     },
     {
-     "team": "レジスタＦＣ",
-     "win": 10,
-     "draw": 1,
-     "loss": 4,
-     "played": 15,
-     "points": 31,
-     "pdf_points": 31,
-     "rank": 2,
-     "h2h": [
-      null,
-      [
-       "loss"
-      ],
-      [
-       "loss"
-      ],
-      [
-       "draw"
-      ],
-      [
-       "win",
-       "win"
-      ],
-      [
-       "loss",
-       "win"
-      ],
-      [
-       "win",
-       "loss"
-      ],
-      [
-       "win",
-       "win"
-      ],
-      [
-       "win",
-       "win"
-      ],
-      [
-       "win",
-       "win"
-      ]
-     ],
-     "opp_labels": [
-      "レジスタＦＣ",
-      "RB大宮アルディージャU-12",
-      "上尾朝日ＦＣスポーツ少年団",
-      "エクセレントフィートＦＣ",
-      "新座片山フットボールクラブ少年団",
-      "浦和レッドダイヤモンズジュニア",
-      "ＦＣアビリスタ",
-      "１ＦＣ川越水上公園",
-      "江南南サッカー少年団",
-      "ヴィオレータフットボールクラブ"
-     ],
-     "pdf_rank": null,
-     "notes": [
-      "tiebreak"
-     ],
-     "note": "tiebreak"
-    },
-    {
-     "team": "浦和レッドダイヤモンズジュニア",
-     "win": 10,
-     "draw": 1,
-     "loss": 3,
-     "played": 14,
-     "points": 31,
-     "pdf_points": 31,
-     "rank": 2,
-     "h2h": [
-      [
-       "win",
-       "loss"
-      ],
-      [
-       "loss"
-      ],
-      [
-       "win"
-      ],
-      [
-       "win",
-       "win"
-      ],
-      [
-       "win",
-       "draw"
-      ],
-      null,
-      [
-       "win"
-      ],
-      [
-       "win",
-       "loss"
-      ],
-      [
-       "win"
-      ],
-      [
-       "win",
-       "win"
-      ]
-     ],
-     "opp_labels": [
-      "レジスタＦＣ",
-      "RB大宮アルディージャU-12",
-      "上尾朝日ＦＣスポーツ少年団",
-      "エクセレントフィートＦＣ",
-      "新座片山フットボールクラブ少年団",
-      "浦和レッドダイヤモンズジュニア",
-      "ＦＣアビリスタ",
-      "１ＦＣ川越水上公園",
-      "江南南サッカー少年団",
-      "ヴィオレータフットボールクラブ"
-     ],
-     "pdf_rank": null,
-     "notes": [
-      "tiebreak"
-     ],
-     "note": "tiebreak"
-    },
-    {
      "team": "エクセレントフィートＦＣ",
-     "win": 8,
+     "win": 10,
      "draw": 3,
      "loss": 4,
-     "played": 15,
-     "points": 27,
-     "pdf_points": 27,
-     "rank": 4,
+     "played": 17,
+     "points": 33,
+     "pdf_points": 33,
+     "rank": 2,
      "h2h": [
       [
-       "draw"
+       "draw",
+       "win"
       ],
       [
+       "win",
        "win"
       ],
       [
@@ -273,13 +151,13 @@
     },
     {
      "team": "ＦＣアビリスタ",
-     "win": 9,
+     "win": 11,
      "draw": 0,
      "loss": 6,
-     "played": 15,
-     "points": 27,
-     "pdf_points": 27,
-     "rank": 4,
+     "played": 17,
+     "points": 33,
+     "pdf_points": 33,
+     "rank": 2,
      "h2h": [
       [
        "loss",
@@ -306,13 +184,15 @@
       ],
       null,
       [
-       "loss"
+       "loss",
+       "win"
       ],
       [
        "win",
        "win"
       ],
       [
+       "win",
        "win"
       ]
      ],
@@ -335,16 +215,143 @@
      "note": "tiebreak"
     },
     {
+     "team": "RB大宮アルディージャU-12",
+     "win": 10,
+     "draw": 2,
+     "loss": 5,
+     "played": 17,
+     "points": 32,
+     "pdf_points": 32,
+     "rank": 4,
+     "h2h": [
+      [
+       "win"
+      ],
+      null,
+      [
+       "draw",
+       "win"
+      ],
+      [
+       "loss",
+       "loss"
+      ],
+      [
+       "win",
+       "win"
+      ],
+      [
+       "win",
+       "loss"
+      ],
+      [
+       "win",
+       "loss"
+      ],
+      [
+       "win",
+       "draw"
+      ],
+      [
+       "win",
+       "win"
+      ],
+      [
+       "win",
+       "loss"
+      ]
+     ],
+     "opp_labels": [
+      "レジスタＦＣ",
+      "RB大宮アルディージャU-12",
+      "上尾朝日ＦＣスポーツ少年団",
+      "エクセレントフィートＦＣ",
+      "新座片山フットボールクラブ少年団",
+      "浦和レッドダイヤモンズジュニア",
+      "ＦＣアビリスタ",
+      "１ＦＣ川越水上公園",
+      "江南南サッカー少年団",
+      "ヴィオレータフットボールクラブ"
+     ],
+     "pdf_rank": null,
+     "notes": [],
+     "note": null
+    },
+    {
+     "team": "レジスタＦＣ",
+     "win": 10,
+     "draw": 1,
+     "loss": 6,
+     "played": 17,
+     "points": 31,
+     "pdf_points": 31,
+     "rank": 5,
+     "h2h": [
+      null,
+      [
+       "loss"
+      ],
+      [
+       "loss",
+       "loss"
+      ],
+      [
+       "draw",
+       "loss"
+      ],
+      [
+       "win",
+       "win"
+      ],
+      [
+       "loss",
+       "win"
+      ],
+      [
+       "win",
+       "loss"
+      ],
+      [
+       "win",
+       "win"
+      ],
+      [
+       "win",
+       "win"
+      ],
+      [
+       "win",
+       "win"
+      ]
+     ],
+     "opp_labels": [
+      "レジスタＦＣ",
+      "RB大宮アルディージャU-12",
+      "上尾朝日ＦＣスポーツ少年団",
+      "エクセレントフィートＦＣ",
+      "新座片山フットボールクラブ少年団",
+      "浦和レッドダイヤモンズジュニア",
+      "ＦＣアビリスタ",
+      "１ＦＣ川越水上公園",
+      "江南南サッカー少年団",
+      "ヴィオレータフットボールクラブ"
+     ],
+     "pdf_rank": null,
+     "notes": [],
+     "note": null
+    },
+    {
      "team": "上尾朝日ＦＣスポーツ少年団",
-     "win": 6,
+     "win": 8,
      "draw": 3,
      "loss": 5,
-     "played": 14,
-     "points": 21,
-     "pdf_points": 21,
+     "played": 16,
+     "points": 27,
+     "pdf_points": 27,
      "rank": 6,
      "h2h": [
       [
+       "win",
        "win"
       ],
       [
@@ -357,7 +364,8 @@
        "loss"
       ],
       [
-       "draw"
+       "draw",
+       "win"
       ],
       [
        "loss"
@@ -395,14 +403,77 @@
      "note": null
     },
     {
+     "team": "１ＦＣ川越水上公園",
+     "win": 5,
+     "draw": 2,
+     "loss": 10,
+     "played": 17,
+     "points": 17,
+     "pdf_points": 17,
+     "rank": 7,
+     "h2h": [
+      [
+       "loss",
+       "loss"
+      ],
+      [
+       "loss",
+       "draw"
+      ],
+      [
+       "loss",
+       "win"
+      ],
+      [
+       "loss",
+       "draw"
+      ],
+      [
+       "win"
+      ],
+      [
+       "loss",
+       "win"
+      ],
+      [
+       "win",
+       "loss"
+      ],
+      null,
+      [
+       "loss",
+       "win"
+      ],
+      [
+       "loss",
+       "loss"
+      ]
+     ],
+     "opp_labels": [
+      "レジスタＦＣ",
+      "RB大宮アルディージャU-12",
+      "上尾朝日ＦＣスポーツ少年団",
+      "エクセレントフィートＦＣ",
+      "新座片山フットボールクラブ少年団",
+      "浦和レッドダイヤモンズジュニア",
+      "ＦＣアビリスタ",
+      "１ＦＣ川越水上公園",
+      "江南南サッカー少年団",
+      "ヴィオレータフットボールクラブ"
+     ],
+     "pdf_rank": null,
+     "notes": [],
+     "note": null
+    },
+    {
      "team": "ヴィオレータフットボールクラブ",
      "win": 5,
      "draw": 1,
-     "loss": 9,
-     "played": 15,
+     "loss": 11,
+     "played": 17,
      "points": 16,
      "pdf_points": 16,
-     "rank": 7,
+     "rank": 8,
      "h2h": [
       [
        "loss",
@@ -420,13 +491,15 @@
        "loss"
       ],
       [
-       "draw"
+       "draw",
+       "loss"
       ],
       [
        "loss",
        "loss"
       ],
       [
+       "loss",
        "loss"
       ],
       [
@@ -456,14 +529,14 @@
      "note": null
     },
     {
-     "team": "１ＦＣ川越水上公園",
-     "win": 4,
-     "draw": 2,
-     "loss": 9,
-     "played": 15,
-     "points": 14,
-     "pdf_points": 14,
-     "rank": 8,
+     "team": "新座片山フットボールクラブ少年団",
+     "win": 1,
+     "draw": 6,
+     "loss": 10,
+     "played": 17,
+     "points": 9,
+     "pdf_points": 9,
+     "rank": 9,
      "h2h": [
       [
        "loss",
@@ -471,30 +544,95 @@
       ],
       [
        "loss",
+       "loss"
+      ],
+      [
+       "draw",
+       "loss"
+      ],
+      [
+       "loss",
        "draw"
-      ],
-      [
-       "loss",
-       "win"
-      ],
-      [
-       "loss",
-       "draw"
-      ],
-      [
-       "win"
-      ],
-      [
-       "loss",
-       "win"
-      ],
-      [
-       "win"
       ],
       null,
       [
+       "loss",
+       "draw"
+      ],
+      [
+       "loss",
        "loss"
       ],
+      [
+       "loss"
+      ],
+      [
+       "draw",
+       "draw"
+      ],
+      [
+       "draw",
+       "win"
+      ]
+     ],
+     "opp_labels": [
+      "レジスタＦＣ",
+      "RB大宮アルディージャU-12",
+      "上尾朝日ＦＣスポーツ少年団",
+      "エクセレントフィートＦＣ",
+      "新座片山フットボールクラブ少年団",
+      "浦和レッドダイヤモンズジュニア",
+      "ＦＣアビリスタ",
+      "１ＦＣ川越水上公園",
+      "江南南サッカー少年団",
+      "ヴィオレータフットボールクラブ"
+     ],
+     "pdf_rank": null,
+     "notes": [],
+     "note": null
+    },
+    {
+     "team": "江南南サッカー少年団",
+     "win": 1,
+     "draw": 4,
+     "loss": 12,
+     "played": 17,
+     "points": 7,
+     "pdf_points": 7,
+     "rank": 10,
+     "h2h": [
+      [
+       "loss",
+       "loss"
+      ],
+      [
+       "loss",
+       "loss"
+      ],
+      [
+       "loss",
+       "draw"
+      ],
+      [
+       "loss"
+      ],
+      [
+       "draw",
+       "draw"
+      ],
+      [
+       "loss",
+       "draw"
+      ],
+      [
+       "loss",
+       "loss"
+      ],
+      [
+       "win",
+       "loss"
+      ],
+      null,
       [
        "loss",
        "loss"
@@ -515,136 +653,10 @@
      "pdf_rank": null,
      "notes": [],
      "note": null
-    },
-    {
-     "team": "新座片山フットボールクラブ少年団",
-     "win": 0,
-     "draw": 6,
-     "loss": 9,
-     "played": 15,
-     "points": 6,
-     "pdf_points": 6,
-     "rank": 9,
-     "h2h": [
-      [
-       "loss",
-       "loss"
-      ],
-      [
-       "loss",
-       "loss"
-      ],
-      [
-       "draw"
-      ],
-      [
-       "loss",
-       "draw"
-      ],
-      null,
-      [
-       "loss",
-       "draw"
-      ],
-      [
-       "loss",
-       "loss"
-      ],
-      [
-       "loss"
-      ],
-      [
-       "draw",
-       "draw"
-      ],
-      [
-       "draw"
-      ]
-     ],
-     "opp_labels": [
-      "レジスタＦＣ",
-      "RB大宮アルディージャU-12",
-      "上尾朝日ＦＣスポーツ少年団",
-      "エクセレントフィートＦＣ",
-      "新座片山フットボールクラブ少年団",
-      "浦和レッドダイヤモンズジュニア",
-      "ＦＣアビリスタ",
-      "１ＦＣ川越水上公園",
-      "江南南サッカー少年団",
-      "ヴィオレータフットボールクラブ"
-     ],
-     "pdf_rank": null,
-     "notes": [
-      "tiebreak"
-     ],
-     "note": "tiebreak"
-    },
-    {
-     "team": "江南南サッカー少年団",
-     "win": 1,
-     "draw": 3,
-     "loss": 11,
-     "played": 15,
-     "points": 6,
-     "pdf_points": 6,
-     "rank": 9,
-     "h2h": [
-      [
-       "loss",
-       "loss"
-      ],
-      [
-       "loss",
-       "loss"
-      ],
-      [
-       "loss",
-       "draw"
-      ],
-      [
-       "loss"
-      ],
-      [
-       "draw",
-       "draw"
-      ],
-      [
-       "loss"
-      ],
-      [
-       "loss",
-       "loss"
-      ],
-      [
-       "win"
-      ],
-      null,
-      [
-       "loss",
-       "loss"
-      ]
-     ],
-     "opp_labels": [
-      "レジスタＦＣ",
-      "RB大宮アルディージャU-12",
-      "上尾朝日ＦＣスポーツ少年団",
-      "エクセレントフィートＦＣ",
-      "新座片山フットボールクラブ少年団",
-      "浦和レッドダイヤモンズジュニア",
-      "ＦＣアビリスタ",
-      "１ＦＣ川越水上公園",
-      "江南南サッカー少年団",
-      "ヴィオレータフットボールクラブ"
-     ],
-     "pdf_rank": null,
-     "notes": [
-      "tiebreak"
-     ],
-     "note": "tiebreak"
     }
    ],
-   "pdf_date": "2026-11-01",
-   "last_changed": "2026-11-07"
+   "pdf_date": "2026-12-13",
+   "last_changed": "2026-12-16"
   },
   {
    "id": "2357",
